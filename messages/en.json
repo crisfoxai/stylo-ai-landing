@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "features": "Features",
+    "faq": "FAQ",
+    "waitlist": "Join Waitlist"
+  },
+  "hero": {
+    "badge": "Coming soon",
+    "headline": "Your AI-Powered Personal Stylist",
+    "subheadline": "Stylo AI organizes your wardrobe, generates perfect outfits for any occasion, and lets you try them on virtually — all from your phone.",
+    "cta": "Join the Waitlist",
+    "disclaimer": "Free during beta · No credit card required"
+  },
+  "features": {
+    "title": "Everything your wardrobe needs",
+    "subtitle": "One app to manage, style, and rediscover everything in your closet.",
+    "items": [
+      {
+        "title": "Smart Wardrobe",
+        "description": "Upload your clothes once. Our AI automatically categorizes, tags, and organizes everything."
+      },
+      {
+        "title": "AI Outfit Generator",
+        "description": "Get personalized outfit suggestions based on your style, occasion, weather, and mood."
+      },
+      {
+        "title": "Virtual Try-On",
+        "description": "See how any outfit looks on you before getting dressed. Powered by advanced AI."
+      },
+      {
+        "title": "Style Profile",
+        "description": "Tell us your style preferences once and our AI learns and improves with every outfit."
+      }
+    ]
+  },
+  "waitlist": {
+    "title": "Be the first to try Stylo AI",
+    "subtitle": "Join thousands of fashion lovers waiting for early access. We'll notify you when we launch.",
+    "placeholder": "Enter your email",
+    "button": "Join Waitlist",
+    "success": "You're on the list! We'll be in touch soon.",
+    "error": "Something went wrong. Please try again.",
+    "privacy": "We respect your privacy. No spam, ever."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "When will Stylo AI launch?",
+        "answer": "We're targeting a public launch in Q3 2026. Waitlist members will get early access before the general release."
+      },
+      {
+        "question": "Which platforms will it be available on?",
+        "answer": "Stylo AI will be available on iOS and Android, plus a companion web app."
+      },
+      {
+        "question": "How does the AI outfit generator work?",
+        "answer": "Our AI analyzes your wardrobe, learns your style preferences, and considers factors like occasion, weather, and mood to suggest personalized outfits."
+      },
+      {
+        "question": "Is my data private?",
+        "answer": "Absolutely. Your wardrobe and personal data are encrypted and never shared with third parties. You own your data."
+      },
+      {
+        "question": "How much will it cost?",
+        "answer": "Stylo AI will offer a free tier with core features. Premium features like virtual try-on and unlimited AI generations will be part of a paid subscription."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Your AI-powered personal stylist.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
+  }
+}

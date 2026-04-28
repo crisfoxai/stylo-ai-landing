@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "features": "Características",
+    "faq": "FAQ",
+    "waitlist": "Unirme a la lista"
+  },
+  "hero": {
+    "badge": "Próximamente",
+    "headline": "Tu estilista personal con IA",
+    "subheadline": "Stylo AI organiza tu guardarropa, genera outfits perfectos para cada ocasión y te permite probártelos virtualmente — todo desde tu teléfono.",
+    "cta": "Unirme a la lista de espera",
+    "disclaimer": "Gratis durante el beta · Sin tarjeta de crédito"
+  },
+  "features": {
+    "title": "Todo lo que tu guardarropa necesita",
+    "subtitle": "Una app para gestionar, estilizar y redescubrir todo lo que hay en tu closet.",
+    "items": [
+      {
+        "title": "Guardarropa inteligente",
+        "description": "Subí tus prendas una vez. Nuestra IA las categoriza, etiqueta y organiza automáticamente."
+      },
+      {
+        "title": "Generador de outfits con IA",
+        "description": "Recibí sugerencias de outfits personalizadas según tu estilo, ocasión, clima y estado de ánimo."
+      },
+      {
+        "title": "Prueba virtual",
+        "description": "Mirá cómo te queda cualquier outfit antes de vestirte. Impulsado por IA avanzada."
+      },
+      {
+        "title": "Perfil de estilo",
+        "description": "Contanos tus preferencias una vez y nuestra IA aprende y mejora con cada outfit."
+      }
+    ]
+  },
+  "waitlist": {
+    "title": "Sé el primero en probar Stylo AI",
+    "subtitle": "Unite a miles de amantes de la moda que esperan acceso anticipado. Te avisamos cuando lancemos.",
+    "placeholder": "Ingresá tu email",
+    "button": "Unirme a la lista",
+    "success": "¡Estás en la lista! Nos pondremos en contacto pronto.",
+    "error": "Algo salió mal. Por favor, intentalo de nuevo.",
+    "privacy": "Respetamos tu privacidad. Sin spam, nunca."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cuándo lanzará Stylo AI?",
+        "answer": "Apuntamos a un lanzamiento público en Q3 2026. Los miembros de la lista de espera tendrán acceso anticipado antes del lanzamiento general."
+      },
+      {
+        "question": "¿En qué plataformas estará disponible?",
+        "answer": "Stylo AI estará disponible en iOS y Android, más una app web complementaria."
+      },
+      {
+        "question": "¿Cómo funciona el generador de outfits con IA?",
+        "answer": "Nuestra IA analiza tu guardarropa, aprende tus preferencias de estilo y considera factores como la ocasión, el clima y tu estado de ánimo para sugerir outfits personalizados."
+      },
+      {
+        "question": "¿Son privados mis datos?",
+        "answer": "Absolutamente. Tu guardarropa y datos personales están encriptados y nunca se comparten con terceros. Sos dueño de tus datos."
+      },
+      {
+        "question": "¿Cuánto costará?",
+        "answer": "Stylo AI ofrecerá un nivel gratuito con funciones básicas. Funciones premium como la prueba virtual y generaciones de IA ilimitadas serán parte de una suscripción paga."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Tu estilista personal con IA.",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "rights": "Todos los derechos reservados."
+  }
+}
